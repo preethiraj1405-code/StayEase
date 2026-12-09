@@ -13,7 +13,12 @@ StayEase is a Java-based Hotel Reservation System developed using Java Swing. It
 - UPI QR Code Generation (Demo)
 - Booking History
 - Data Persistence using File Handling
+## Project Highlights
 
+- User-friendly graphical interface built using Java Swing.
+- Automatic room availability updates based on reservations.
+- Booking validation to prevent overlapping reservations.
+- Persistent storage to retain booking data after restarting the application.
 ## Technologies Used
 - Java
 - Java Swing
